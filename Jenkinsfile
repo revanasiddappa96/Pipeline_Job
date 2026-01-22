@@ -3,9 +3,9 @@ pipeline {
     
     stages {
         
-        stage('plan'){
+        stage('Plan'){
             steps{
-                echo "planning of the application"
+                echo "Planning of the application."
             }
         }
         stage('Build') {
